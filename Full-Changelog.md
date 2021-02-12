@@ -1,3 +1,39 @@
+### Survive Create Prosper 3 has been updated to version 3.44.40.148.25
+
+**ALWAYS BACKUP YOUR WORLDS BEFORE UPDATING!!! I CAN NOT STRESS THIS ENOUGH! MAKE. BACKUPS!**
+
+- **News:** I know I know, I said the last update would be the EOL for SCP3. However, there were many updates available for mods in Survive Create Prosper 3, so I decided to roll out another update. If you find anything wrong with SCP3, open an issue on the [GitHub](https://github.com/Griefed/Survive-Create-Prosper/issues).
+
+- **General notes:** When running the server, you may need to type "/fml confirm" into the console to continue using previous worlds. That happens when an update for a mod removes content previously available in that mod.
+
+- **Updated Forge to: 14.23.5.2855**
+
+- Updated:
+	- Avaritia 1.1x
+	- Backpacks!
+	- Champions
+	- Construct's Armory
+	- CraftTweaker
+	- Ender IO
+	- Ender IO Endergy
+	- Exchangers
+	- Extreme Reactors
+	- Foam​Fix
+	- FTB Utilities
+	- Future MC
+	- GunpowderLib
+	- Immersive Railroading
+	- Integration Foregoing
+	- It's the little things
+	- LibraryEx
+	- Mystical Adaptations
+	- Mystical Creations
+	- NetherEx
+	- Patchouli
+	- UniDict
+	- ZeroCore 2
+
+
 # SCP - Survive, Create, Prosper has been updated to version 3.22.40.148.25
 ALWAYS BACKUP YOUR WORLDS BEFORE UPDATING!!! I CAN NOT STRESS THIS ENOUGH! MAKE. BACKUPS!
 General notes about this update:
