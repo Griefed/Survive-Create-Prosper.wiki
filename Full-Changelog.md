@@ -1,3 +1,106 @@
+### Survive Create Prosper 3 has been updated to version 4.1.0
+
+**ALWAYS BACKUP YOUR WORLDS BEFORE UPDATING!!! I CAN NOT STRESS THIS ENOUGH! MAKE. BACKUPS!**
+**If you find anything wrong with SCP3, open an issue on the [GitHub](https://github.com/Griefed/Survive-Create-Prosper/issues) issues page.**
+**When running the server, you may need to type "/fml confirm" into the console to continue using previous worlds. That happens when an update for a mod removes content previously available in that mod.**
+
+##### Removed:
+
+- It's The Little Things
+
+##### Added:
+
+- RandomPatches (Forge)
+- Random Things
+- RandomTweaks
+- RandomPatches Integration
+- Wall-Jump! [FORGE]
+
+### Survive Create Prosper 3 has been updated to version 4.0.0
+
+**ALWAYS BACKUP YOUR WORLDS BEFORE UPDATING!!! I CAN NOT STRESS THIS ENOUGH! MAKE. BACKUPS!**
+**If you find anything wrong with SCP3, open an issue on the [GitHub](https://github.com/Griefed/Survive-Create-Prosper/issues) issues page.**
+**When running the server, you may need to type "/fml confirm" into the console to continue using previous worlds. That happens when an update for a mod removes content previously available in that mod.**
+
+##### News:
+
+##### Removed:
+
+- Better Foliage
+- Custom Discord RPC
+- VanillaFix
+- Chat Emotes (formerly EiraMoticons)
+
+##### Added:
+
+- Oh The Biomes You'll Go Fixes
+- YUNG's Better Mineshafts
+- YUNG's Better Caves
+- BisectHosting Server Integration Menu [FORGE]
+
+##### Updates:
+
+- Forge 14.23.5.2860
+
+- AbyssalCraft
+- AbyssalCraft Integration
+- B.A.S.E
+- Baubley Heart Canisters
+- Better Foliage
+- BiblioCraft
+- Biomes O' Plenty
+- Botania
+- Brandon's Core
+- CraftTweaker
+- Decocraft
+- Doomlike Dungeons
+- Draconic Evolution
+- Ender IO
+- Ender IO Endergy
+- Exchangers
+- Foam​Fix
+- Future MC
+- Immersive Railroading
+- It's the little things
+- JustEnoughIDs
+- LibraryEx
+- MrCrayfish's Furniture Mod
+- Mystical Adaptations
+- Mystical Creations
+- NetherEx
+- OMLib
+- Open Modular Turrets
+- PTRLib
+- Reborn Core
+- Security Craft
+- SpatialCompat
+- Tesla Core Lib
+- Torchmaster
+- Underground Biomes
+- UniDict
+- Universal Mod Core
+- Unlimited Chisel Works
+- WanionLib
+
+### Survive Create Prosper 3 has been updated to version 3.5.0
+
+**ALWAYS BACKUP YOUR WORLDS BEFORE UPDATING!!! I CAN NOT STRESS THIS ENOUGH! MAKE. BACKUPS!**
+
+- If you find anything wrong with SCP3, open an issue on the [GitHub](https://github.com/Griefed/Survive-Create-Prosper/issues) issues page.
+
+- **General notes:** When running the server, you may need to type "/fml confirm" into the console to continue using previous worlds. That happens when an update for a mod removes content previously available in that mod.
+
+- Updated:
+	- Better Foliage
+	- CraftTweaker
+	- Exchangers
+	- Foam​Fix
+	- Mystical Creations
+	- Security Craft
+	- SpatialCompat
+	- UniDict
+	- Unlimited Chisel Works
+
 ### Survive Create Prosper 3 has been updated to version 3.44.40.148.25
 
 **ALWAYS BACKUP YOUR WORLDS BEFORE UPDATING!!! I CAN NOT STRESS THIS ENOUGH! MAKE. BACKUPS!**
